@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "actions": {
+    "actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9": {
+      "repo": "actions/cache",
+      "tag": "v6.1.0",
+      "sha": "55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
+      "published": "2026-06-26T19:17:06Z",
+      "committed": "2026-06-23T20:30:28Z",
+      "ageFrom": "2026-06-26T19:17:06Z",
+      "pinned": "2026-12-14"
+    },
+    "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1": {
+      "repo": "actions/checkout",
+      "tag": "v7.0.1",
+      "sha": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+      "published": "2026-07-20T15:10:05Z",
+      "committed": "2026-07-17T18:45:11Z",
+      "ageFrom": "2026-07-20T15:10:05Z",
+      "pinned": "2026-12-14"
+    },
+    "actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce": {
+      "repo": "actions/setup-node",
+      "tag": "v7.2.0",
+      "sha": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+      "immutable": true,
+      "published": "2026-12-02T02:48:31Z",
+      "ageFrom": "2026-12-02T02:48:31Z",
+      "pinned": "2026-12-14"
+    },
+    "googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a": {
+      "repo": "googleapis/release-please-action",
+      "tag": "v5.0.2",
+      "sha": "668c1de704f17c706ec89857d41bc761a4835d9a",
+      "published": "2026-12-09T23:27:26Z",
+      "committed": "2026-12-09T23:20:59Z",
+      "ageFrom": "2026-12-09T23:27:26Z",
+      "pinned": "2026-12-17"
+    },
+    "pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115": {
+      "repo": "pnpm/action-setup",
+      "tag": "v6.1.1",
+      "sha": "73e46992e05b19abd31f2f3c20e0e7370d762115",
+      "immutable": true,
+      "published": "2026-11-03T13:50:23Z",
+      "ageFrom": "2026-11-03T13:50:23Z",
+      "pinned": "2026-12-14"
+    }
+  }
+}
